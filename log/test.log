@@ -1,0 +1,431 @@
+2026-04-06 17:10:07,462 - common.excel_utils - INFO - 加载 Excel 文件：D:\PythonProject4\data/data1.xlsx
+2026-04-06 17:10:07,475 - common.excel_utils - INFO - 列名：['登录测试用例', '账号', '密码']
+2026-04-06 17:10:07,475 - common.excel_utils - INFO - 读取到 6 行数据
+2026-04-06 17:10:07,475 - common.excel_utils - INFO - 获取到 6 条登录测试数据
+2026-04-06 17:10:07,475 - common.excel_utils - INFO - Excel 工作簿已关闭
+2026-04-06 17:10:07,475 - conftest - INFO - 从 Excel 读取到 6 条登录测试数据
+2026-04-06 17:25:56,127 - common.excel_utils - INFO - 加载 Excel 文件：D:\PythonProject4\data/data1.xlsx
+2026-04-06 17:25:56,148 - common.excel_utils - INFO - 列名：['登录测试用例', '账号', '密码']
+2026-04-06 17:25:56,148 - common.excel_utils - INFO - 读取到 6 行数据
+2026-04-06 17:25:56,149 - common.excel_utils - INFO - 获取到 6 条登录测试数据
+2026-04-06 17:25:56,149 - common.excel_utils - INFO - Excel 工作簿已关闭
+2026-04-06 17:25:56,149 - conftest - INFO - 从 Excel 读取到 6 条登录测试数据
+2026-04-06 17:26:13,105 - common.excel_utils - INFO - 加载 Excel 文件：D:\PythonProject4\data/data1.xlsx
+2026-04-06 17:26:13,118 - common.excel_utils - INFO - 列名：['登录测试用例', '账号', '密码']
+2026-04-06 17:26:13,118 - common.excel_utils - INFO - 读取到 6 行数据
+2026-04-06 17:26:13,118 - common.excel_utils - INFO - 获取到 6 条登录测试数据
+2026-04-06 17:26:13,118 - common.excel_utils - INFO - Excel 工作簿已关闭
+2026-04-06 17:26:13,118 - conftest - INFO - 从 Excel 读取到 6 条登录测试数据
+2026-04-06 17:27:39,298 - common.excel_utils - INFO - 加载 Excel 文件：D:\PythonProject4\data/data1.xlsx
+2026-04-06 17:27:39,311 - common.excel_utils - INFO - 列名：['登录测试用例', '账号', '密码']
+2026-04-06 17:27:39,311 - common.excel_utils - INFO - 读取到 6 行数据
+2026-04-06 17:27:39,311 - common.excel_utils - INFO - 获取到 6 条登录测试数据
+2026-04-06 17:27:39,311 - common.excel_utils - INFO - Excel 工作簿已关闭
+2026-04-06 17:27:39,312 - conftest - INFO - 从 Excel 读取到 6 条登录测试数据
+2026-04-06 17:27:39,410 - WDM - INFO - ====== WebDriver manager ======
+2026-04-06 17:27:41,839 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:27:42,343 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:27:42,801 - WDM - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-06 17:27:44,434 - conftest - INFO - 浏览器启动成功
+2026-04-06 17:27:45,459 - page.login - INFO - 已打开页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:27:45,459 - conftest - INFO - 已打开登录页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:27:45,459 - testcase.test_create_topics - INFO - 执行创建有效帖子测试
+2026-04-06 17:27:55,512 - page.create_topics - ERROR - 发布帖子按钮未找到或不可点击
+2026-04-06 17:27:57,893 - conftest - INFO - 浏览器已关闭
+2026-04-06 17:27:57,895 - WDM - INFO - ====== WebDriver manager ======
+2026-04-06 17:28:00,194 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:28:00,688 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:28:01,175 - WDM - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-06 17:28:01,870 - conftest - INFO - 浏览器启动成功
+2026-04-06 17:28:02,611 - page.login - INFO - 已打开页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:28:02,611 - conftest - INFO - 已打开登录页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:28:02,612 - testcase.test_create_topics - INFO - 执行不同分类创建帖子测试
+2026-04-06 17:29:29,017 - common.excel_utils - INFO - 加载 Excel 文件：D:\PythonProject4\data/data1.xlsx
+2026-04-06 17:29:29,030 - common.excel_utils - INFO - 列名：['登录测试用例', '账号', '密码']
+2026-04-06 17:29:29,030 - common.excel_utils - INFO - 读取到 6 行数据
+2026-04-06 17:29:29,030 - common.excel_utils - INFO - 获取到 6 条登录测试数据
+2026-04-06 17:29:29,030 - common.excel_utils - INFO - Excel 工作簿已关闭
+2026-04-06 17:29:29,030 - conftest - INFO - 从 Excel 读取到 6 条登录测试数据
+2026-04-06 17:29:58,279 - common.excel_utils - INFO - 加载 Excel 文件：D:\PythonProject4\data/data1.xlsx
+2026-04-06 17:29:58,291 - common.excel_utils - INFO - 列名：['登录测试用例', '账号', '密码']
+2026-04-06 17:29:58,291 - common.excel_utils - INFO - 读取到 6 行数据
+2026-04-06 17:29:58,291 - common.excel_utils - INFO - 获取到 6 条登录测试数据
+2026-04-06 17:29:58,292 - common.excel_utils - INFO - Excel 工作簿已关闭
+2026-04-06 17:29:58,292 - conftest - INFO - 从 Excel 读取到 6 条登录测试数据
+2026-04-06 17:29:58,386 - WDM - INFO - ====== WebDriver manager ======
+2026-04-06 17:30:00,858 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:30:01,363 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:30:01,868 - WDM - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-06 17:30:02,572 - conftest - INFO - 浏览器启动成功
+2026-04-06 17:30:03,070 - page.login - INFO - 已打开页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:30:03,070 - conftest - INFO - 已打开登录页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:30:03,070 - page.login - INFO - 执行登录操作，用户名：admin
+2026-04-06 17:30:03,156 - page.login - INFO - 已输入用户名：admin
+2026-04-06 17:30:03,221 - page.login - INFO - 已输入密码
+2026-04-06 17:30:03,356 - page.login - INFO - 已点击登录按钮
+2026-04-06 17:30:03,356 - conftest - INFO - 已执行登录操作：admin/123456
+2026-04-06 17:30:15,430 - page.login - INFO - 通过备用方式获取到登录用户：admin
+2026-04-06 17:30:15,430 - conftest - INFO - 登录成功，当前用户：admin
+2026-04-06 17:30:15,431 - testcase.test_create_topics - INFO - 执行创建有效帖子测试
+2026-04-06 17:30:15,491 - page.create_topics - INFO - 已点击发布帖子按钮
+2026-04-06 17:30:15,604 - page.create_topics - INFO - 已输入标题：测试帖子_1775467815
+2026-04-06 17:30:15,670 - page.create_topics - INFO - 已输入内容
+2026-04-06 17:30:15,726 - page.create_topics - INFO - 已选择分类：工作帖
+2026-04-06 17:30:15,785 - page.create_topics - INFO - 已点击提交按钮
+2026-04-06 17:30:15,785 - testcase.test_create_topics - INFO - 成功创建帖子：测试帖子_1775467815
+2026-04-06 17:30:18,032 - conftest - INFO - 浏览器已关闭
+2026-04-06 17:30:18,033 - WDM - INFO - ====== WebDriver manager ======
+2026-04-06 17:30:20,292 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:30:20,787 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:30:21,269 - WDM - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-06 17:30:22,024 - conftest - INFO - 浏览器启动成功
+2026-04-06 17:30:22,752 - page.login - INFO - 已打开页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:30:22,752 - conftest - INFO - 已打开登录页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:30:22,752 - page.login - INFO - 执行登录操作，用户名：admin
+2026-04-06 17:30:22,847 - page.login - INFO - 已输入用户名：admin
+2026-04-06 17:30:22,909 - page.login - INFO - 已输入密码
+2026-04-06 17:30:22,975 - page.login - INFO - 已点击登录按钮
+2026-04-06 17:30:22,975 - conftest - INFO - 已执行登录操作：admin/123456
+2026-04-06 17:30:35,001 - page.login - INFO - 通过备用方式获取到登录用户：admin
+2026-04-06 17:30:35,002 - conftest - INFO - 登录成功，当前用户：admin
+2026-04-06 17:30:35,002 - testcase.test_create_topics - INFO - 执行不同分类创建帖子测试
+2026-04-06 17:30:35,061 - page.create_topics - INFO - 已点击发布帖子按钮
+2026-04-06 17:30:35,137 - page.create_topics - INFO - 获取到 4 个分类选项
+2026-04-06 17:30:35,137 - testcase.test_create_topics - INFO - 可用分类：['⭐ 精华帖', '💼 工作帖', '💕 相亲帖', '🛒 二手交易']
+2026-04-06 17:30:35,137 - testcase.test_create_topics - INFO - 分类验证通过
+2026-04-06 17:30:37,379 - conftest - INFO - 浏览器已关闭
+2026-04-06 17:30:37,380 - WDM - INFO - ====== WebDriver manager ======
+2026-04-06 17:30:39,666 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:30:40,135 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:30:40,625 - WDM - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-06 17:30:41,376 - conftest - INFO - 浏览器启动成功
+2026-04-06 17:30:42,197 - page.login - INFO - 已打开页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:30:42,198 - conftest - INFO - 已打开登录页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:30:42,198 - page.login - INFO - 执行登录操作，用户名：admin
+2026-04-06 17:30:42,300 - page.login - INFO - 已输入用户名：admin
+2026-04-06 17:30:42,360 - page.login - INFO - 已输入密码
+2026-04-06 17:30:42,427 - page.login - INFO - 已点击登录按钮
+2026-04-06 17:30:42,427 - conftest - INFO - 已执行登录操作：admin/123456
+2026-04-06 17:30:54,494 - page.login - INFO - 通过备用方式获取到登录用户：admin
+2026-04-06 17:30:54,494 - conftest - INFO - 登录成功，当前用户：admin
+2026-04-06 17:30:54,494 - testcase.test_create_topics - INFO - 执行空标题创建帖子测试
+2026-04-06 17:30:54,551 - page.create_topics - INFO - 已点击发布帖子按钮
+2026-04-06 17:30:54,634 - page.create_topics - INFO - 已选择分类：工作帖
+2026-04-06 17:30:54,682 - page.create_topics - INFO - 已输入标题：
+2026-04-06 17:30:54,748 - page.create_topics - INFO - 已输入内容
+2026-04-06 17:30:54,805 - page.create_topics - INFO - 已点击提交按钮
+2026-04-06 17:30:56,820 - testcase.test_create_topics - INFO - 当前 URL: https://app-96v6jqe5u1hd.appmiaoda.com/post/create
+2026-04-06 17:35:23,299 - common.excel_utils - INFO - 加载 Excel 文件：D:\PythonProject4\data/data1.xlsx
+2026-04-06 17:35:23,313 - common.excel_utils - INFO - 列名：['登录测试用例', '账号', '密码']
+2026-04-06 17:35:23,313 - common.excel_utils - INFO - 读取到 6 行数据
+2026-04-06 17:35:23,313 - common.excel_utils - INFO - 获取到 6 条登录测试数据
+2026-04-06 17:35:23,313 - common.excel_utils - INFO - Excel 工作簿已关闭
+2026-04-06 17:35:23,313 - conftest - INFO - 从 Excel 读取到 6 条登录测试数据
+2026-04-06 17:35:23,437 - WDM - INFO - ====== WebDriver manager ======
+2026-04-06 17:35:25,978 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:35:26,428 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:35:27,006 - WDM - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-06 17:35:27,752 - conftest - INFO - 浏览器启动成功
+2026-04-06 17:35:28,845 - page.login - INFO - 已打开页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:35:28,845 - conftest - INFO - 已打开登录页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:35:28,845 - page.login - INFO - 执行登录操作，用户名：admin
+2026-04-06 17:35:28,960 - page.login - INFO - 已输入用户名：admin
+2026-04-06 17:35:29,032 - page.login - INFO - 已输入密码
+2026-04-06 17:35:29,121 - page.login - INFO - 已点击登录按钮
+2026-04-06 17:35:29,122 - conftest - INFO - 已执行登录操作：admin/123456
+2026-04-06 17:35:41,175 - page.login - INFO - 通过备用方式获取到登录用户：admin
+2026-04-06 17:35:41,175 - conftest - INFO - 登录成功，当前用户：admin
+2026-04-06 17:35:41,175 - testcase.test_create_topics - INFO - 执行创建有效帖子测试
+2026-04-06 17:35:41,236 - page.create_topics - INFO - 已点击发布帖子按钮
+2026-04-06 17:35:41,356 - page.create_topics - INFO - 已输入标题：测试帖子_1775468141
+2026-04-06 17:35:41,436 - page.create_topics - INFO - 已输入内容
+2026-04-06 17:35:41,489 - page.create_topics - INFO - 已选择分类：工作帖
+2026-04-06 17:35:41,551 - page.create_topics - INFO - 已点击提交按钮
+2026-04-06 17:35:41,552 - testcase.test_create_topics - INFO - 成功创建帖子：测试帖子_1775468141
+2026-04-06 17:35:43,832 - conftest - INFO - 浏览器已关闭
+2026-04-06 17:35:43,833 - WDM - INFO - ====== WebDriver manager ======
+2026-04-06 17:35:46,617 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:35:47,114 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:35:47,612 - WDM - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-06 17:35:49,367 - conftest - INFO - 浏览器启动成功
+2026-04-06 17:35:50,133 - page.login - INFO - 已打开页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:35:50,133 - conftest - INFO - 已打开登录页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:35:50,133 - page.login - INFO - 执行登录操作，用户名：admin
+2026-04-06 17:35:50,241 - page.login - INFO - 已输入用户名：admin
+2026-04-06 17:35:50,322 - page.login - INFO - 已输入密码
+2026-04-06 17:35:50,415 - page.login - INFO - 已点击登录按钮
+2026-04-06 17:35:50,415 - conftest - INFO - 已执行登录操作：admin/123456
+2026-04-06 17:36:02,451 - page.login - INFO - 通过备用方式获取到登录用户：admin
+2026-04-06 17:36:02,451 - conftest - INFO - 登录成功，当前用户：admin
+2026-04-06 17:36:02,451 - testcase.test_create_topics - INFO - 执行不同分类创建帖子测试
+2026-04-06 17:36:02,510 - page.create_topics - INFO - 已点击发布帖子按钮
+2026-04-06 17:36:02,598 - page.create_topics - INFO - 获取到 4 个分类选项
+2026-04-06 17:36:02,598 - testcase.test_create_topics - INFO - 可用分类：['⭐ 精华帖', '💼 工作帖', '💕 相亲帖', '🛒 二手交易']
+2026-04-06 17:36:02,598 - testcase.test_create_topics - INFO - 分类验证通过
+2026-04-06 17:36:04,859 - conftest - INFO - 浏览器已关闭
+2026-04-06 17:36:04,860 - WDM - INFO - ====== WebDriver manager ======
+2026-04-06 17:36:07,480 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:36:08,034 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:36:08,522 - WDM - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-06 17:36:09,255 - conftest - INFO - 浏览器启动成功
+2026-04-06 17:36:09,731 - page.login - INFO - 已打开页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:36:09,731 - conftest - INFO - 已打开登录页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:36:09,731 - page.login - INFO - 执行登录操作，用户名：admin
+2026-04-06 17:36:09,818 - page.login - INFO - 已输入用户名：admin
+2026-04-06 17:36:09,885 - page.login - INFO - 已输入密码
+2026-04-06 17:36:09,960 - page.login - INFO - 已点击登录按钮
+2026-04-06 17:36:09,960 - conftest - INFO - 已执行登录操作：admin/123456
+2026-04-06 17:36:22,038 - page.login - INFO - 通过备用方式获取到登录用户：admin
+2026-04-06 17:36:22,038 - conftest - INFO - 登录成功，当前用户：admin
+2026-04-06 17:36:22,038 - testcase.test_create_topics - INFO - 执行空标题创建帖子测试
+2026-04-06 17:36:22,102 - page.create_topics - INFO - 已点击发布帖子按钮
+2026-04-06 17:36:22,202 - page.create_topics - INFO - 已选择分类：工作帖
+2026-04-06 17:36:22,268 - page.create_topics - INFO - 已输入标题：
+2026-04-06 17:36:22,355 - page.create_topics - INFO - 已输入内容
+2026-04-06 17:36:22,415 - page.create_topics - INFO - 已点击提交按钮
+2026-04-06 17:36:24,421 - testcase.test_create_topics - INFO - 当前 URL: https://app-96v6jqe5u1hd.appmiaoda.com/post/create
+2026-04-06 17:36:26,649 - conftest - INFO - 浏览器已关闭
+2026-04-06 17:36:26,650 - WDM - INFO - ====== WebDriver manager ======
+2026-04-06 17:36:29,125 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:36:29,641 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:36:30,135 - WDM - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-06 17:36:30,830 - conftest - INFO - 浏览器启动成功
+2026-04-06 17:36:31,270 - page.login - INFO - 已打开页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:36:31,270 - conftest - INFO - 已打开登录页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:36:31,270 - page.login - INFO - 执行登录操作，用户名：admin
+2026-04-06 17:36:31,368 - page.login - INFO - 已输入用户名：admin
+2026-04-06 17:36:31,435 - page.login - INFO - 已输入密码
+2026-04-06 17:36:31,539 - page.login - INFO - 已点击登录按钮
+2026-04-06 17:36:31,539 - conftest - INFO - 已执行登录操作：admin/123456
+2026-04-06 17:36:43,578 - page.login - INFO - 通过备用方式获取到登录用户：admin
+2026-04-06 17:36:43,579 - conftest - INFO - 登录成功，当前用户：admin
+2026-04-06 17:36:43,579 - testcase.test_create_topics - INFO - 执行空内容创建帖子测试
+2026-04-06 17:36:43,641 - page.create_topics - INFO - 已点击发布帖子按钮
+2026-04-06 17:36:43,735 - page.create_topics - INFO - 已选择分类：工作帖
+2026-04-06 17:36:43,849 - page.create_topics - INFO - 已输入标题：测试帖子_1775468203
+2026-04-06 17:36:43,897 - page.create_topics - INFO - 已输入内容
+2026-04-06 17:36:43,950 - page.create_topics - INFO - 已点击提交按钮
+2026-04-06 17:36:45,955 - testcase.test_create_topics - INFO - 当前 URL: https://app-96v6jqe5u1hd.appmiaoda.com/post/create
+2026-04-06 17:36:48,254 - conftest - INFO - 浏览器已关闭
+2026-04-06 17:36:48,255 - WDM - INFO - ====== WebDriver manager ======
+2026-04-06 17:36:50,706 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:36:51,174 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:36:51,628 - WDM - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-06 17:36:52,332 - conftest - INFO - 浏览器启动成功
+2026-04-06 17:36:53,034 - page.login - INFO - 已打开页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:36:53,034 - conftest - INFO - 已打开登录页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:36:53,034 - page.login - INFO - 执行登录操作，用户名：admin
+2026-04-06 17:36:53,136 - page.login - INFO - 已输入用户名：admin
+2026-04-06 17:36:53,203 - page.login - INFO - 已输入密码
+2026-04-06 17:36:53,294 - page.login - INFO - 已点击登录按钮
+2026-04-06 17:36:53,294 - conftest - INFO - 已执行登录操作：admin/123456
+2026-04-06 17:37:05,316 - page.login - INFO - 通过备用方式获取到登录用户：admin
+2026-04-06 17:37:05,317 - conftest - INFO - 登录成功，当前用户：admin
+2026-04-06 17:37:05,317 - testcase.test_create_topics - INFO - 检查发布帖子页面元素
+2026-04-06 17:37:05,383 - page.create_topics - INFO - 已点击发布帖子按钮
+2026-04-06 17:37:17,913 - conftest - INFO - 浏览器已关闭
+2026-04-06 17:37:17,915 - WDM - INFO - ====== WebDriver manager ======
+2026-04-06 17:37:20,364 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:37:20,838 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:37:21,332 - WDM - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-06 17:37:22,056 - conftest - INFO - 浏览器启动成功
+2026-04-06 17:37:22,908 - page.login - INFO - 已打开页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:37:22,908 - conftest - INFO - 已打开登录页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:37:22,908 - page.login - INFO - 执行登录操作，用户名：admin
+2026-04-06 17:37:23,015 - page.login - INFO - 已输入用户名：admin
+2026-04-06 17:37:23,099 - page.login - INFO - 已输入密码
+2026-04-06 17:37:23,180 - page.login - INFO - 已点击登录按钮
+2026-04-06 17:37:23,180 - conftest - INFO - 已执行登录操作：admin/123456
+2026-04-06 17:37:35,228 - page.login - INFO - 通过备用方式获取到登录用户：admin
+2026-04-06 17:37:35,228 - conftest - INFO - 登录成功，当前用户：admin
+2026-04-06 17:37:35,228 - testcase.test_create_topics - INFO - 执行超长标题创建帖子测试
+2026-04-06 17:37:35,287 - page.create_topics - INFO - 已点击发布帖子按钮
+2026-04-06 17:37:35,384 - page.create_topics - INFO - 已选择分类：工作帖
+2026-04-06 17:37:35,857 - page.create_topics - INFO - 已输入标题：AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+2026-04-06 17:37:35,909 - page.create_topics - INFO - 已输入内容
+2026-04-06 17:37:35,965 - page.create_topics - INFO - 已点击提交按钮
+2026-04-06 17:37:37,966 - testcase.test_create_topics - INFO - 超长标题测试完成
+2026-04-06 17:37:40,232 - conftest - INFO - 浏览器已关闭
+2026-04-06 17:37:40,234 - WDM - INFO - ====== WebDriver manager ======
+2026-04-06 17:37:42,682 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:37:43,143 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:37:43,657 - WDM - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-06 17:37:44,340 - conftest - INFO - 浏览器启动成功
+2026-04-06 17:37:44,955 - page.login - INFO - 已打开页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:37:44,955 - conftest - INFO - 已打开登录页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:37:44,956 - page.login - INFO - 执行登录操作，用户名：admin
+2026-04-06 17:37:45,063 - page.login - INFO - 已输入用户名：admin
+2026-04-06 17:37:45,146 - page.login - INFO - 已输入密码
+2026-04-06 17:37:45,236 - page.login - INFO - 已点击登录按钮
+2026-04-06 17:37:45,236 - conftest - INFO - 已执行登录操作：admin/123456
+2026-04-06 17:37:57,317 - page.login - INFO - 通过备用方式获取到登录用户：admin
+2026-04-06 17:37:57,317 - conftest - INFO - 登录成功，当前用户：admin
+2026-04-06 17:37:57,318 - testcase.test_create_topics - INFO - 执行特殊字符创建帖子测试
+2026-04-06 17:37:57,382 - page.create_topics - INFO - 已点击发布帖子按钮
+2026-04-06 17:37:57,480 - page.create_topics - INFO - 已选择分类：工作帖
+2026-04-06 17:37:57,623 - page.create_topics - INFO - 已输入标题：测试帖子！@#$%^&*()_+{}|:<>?
+2026-04-06 17:37:57,757 - page.create_topics - INFO - 已输入内容
+2026-04-06 17:37:57,817 - page.create_topics - INFO - 已点击提交按钮
+2026-04-06 17:37:57,817 - testcase.test_create_topics - INFO - 特殊字符测试完成
+2026-04-06 17:38:00,098 - conftest - INFO - 浏览器已关闭
+2026-04-06 17:38:00,099 - WDM - INFO - ====== WebDriver manager ======
+2026-04-06 17:38:02,579 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:38:03,071 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:38:04,563 - WDM - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-06 17:38:05,342 - conftest - INFO - 浏览器启动成功
+2026-04-06 17:38:06,015 - page.login - INFO - 已打开页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:38:06,015 - conftest - INFO - 已打开登录页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:38:06,015 - page.login - INFO - 执行登录操作，用户名：admin
+2026-04-06 17:38:06,132 - page.login - INFO - 已输入用户名：admin
+2026-04-06 17:38:06,205 - page.login - INFO - 已输入密码
+2026-04-06 17:38:06,283 - page.login - INFO - 已点击登录按钮
+2026-04-06 17:38:06,283 - conftest - INFO - 已执行登录操作：admin/123456
+2026-04-06 17:38:18,326 - page.login - INFO - 通过备用方式获取到登录用户：admin
+2026-04-06 17:38:18,326 - conftest - INFO - 登录成功，当前用户：admin
+2026-04-06 17:38:18,326 - testcase.test_create_topics - INFO - 执行完整工作流程测试
+2026-04-06 17:38:18,326 - page.create_topics - INFO - 开始创建帖子：标题=流程测试_1775468298, 分类=工作帖
+2026-04-06 17:38:18,384 - page.create_topics - INFO - 已点击发布帖子按钮
+2026-04-06 17:38:18,520 - page.create_topics - INFO - 已选择分类：工作帖
+2026-04-06 17:38:18,646 - page.create_topics - INFO - 已输入标题：流程测试_1775468298
+2026-04-06 17:38:18,725 - page.create_topics - INFO - 已输入内容
+2026-04-06 17:38:18,799 - page.create_topics - INFO - 已点击提交按钮
+2026-04-06 17:38:18,799 - testcase.test_create_topics - INFO - 完整流程测试完成：流程测试_1775468298
+2026-04-06 17:38:21,074 - conftest - INFO - 浏览器已关闭
+2026-04-06 17:38:21,075 - WDM - INFO - ====== WebDriver manager ======
+2026-04-06 17:38:23,530 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:38:24,000 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:38:24,466 - WDM - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-06 17:38:25,207 - conftest - INFO - 浏览器启动成功
+2026-04-06 17:38:25,766 - page.login - INFO - 已打开页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:38:25,767 - conftest - INFO - 已打开登录页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:38:25,767 - testcase.test_login - INFO - 执行有效用户登录测试
+2026-04-06 17:38:25,767 - page.login - INFO - 执行登录操作，用户名：admin
+2026-04-06 17:38:25,882 - page.login - INFO - 已输入用户名：admin
+2026-04-06 17:38:25,952 - page.login - INFO - 已输入密码
+2026-04-06 17:38:26,038 - page.login - INFO - 已点击登录按钮
+2026-04-06 17:38:36,123 - page.login - INFO - 通过备用方式获取到登录用户：admin
+2026-04-06 17:38:36,123 - testcase.test_login - INFO - 登录成功，用户：admin
+2026-04-06 17:38:38,390 - conftest - INFO - 浏览器已关闭
+2026-04-06 17:38:38,391 - WDM - INFO - ====== WebDriver manager ======
+2026-04-06 17:38:40,766 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:38:41,256 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:38:41,736 - WDM - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-06 17:38:42,402 - conftest - INFO - 浏览器启动成功
+2026-04-06 17:38:43,382 - page.login - INFO - 已打开页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:38:43,382 - conftest - INFO - 已打开登录页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:38:43,383 - testcase.test_login - INFO - 执行错误密码登录测试
+2026-04-06 17:38:43,383 - page.login - INFO - 执行登录操作，用户名：admin
+2026-04-06 17:38:43,486 - page.login - INFO - 已输入用户名：admin
+2026-04-06 17:38:43,558 - page.login - INFO - 已输入密码
+2026-04-06 17:38:43,656 - page.login - INFO - 已点击登录按钮
+2026-04-06 17:39:03,737 - page.login - WARNING - 未找到登录用户信息
+2026-04-06 17:39:03,737 - testcase.test_login - INFO - 错误密码登录失败，符合预期
+2026-04-06 17:39:05,993 - conftest - INFO - 浏览器已关闭
+2026-04-06 17:39:05,994 - WDM - INFO - ====== WebDriver manager ======
+2026-04-06 17:39:08,500 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:39:08,980 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:39:09,460 - WDM - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-06 17:39:10,140 - conftest - INFO - 浏览器启动成功
+2026-04-06 17:39:10,670 - page.login - INFO - 已打开页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:39:10,670 - conftest - INFO - 已打开登录页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:39:10,671 - testcase.test_login - INFO - 执行空用户名登录测试
+2026-04-06 17:39:10,671 - page.login - INFO - 执行登录操作，用户名：
+2026-04-06 17:39:10,757 - page.login - INFO - 已输入用户名：
+2026-04-06 17:39:10,830 - page.login - INFO - 已输入密码
+2026-04-06 17:39:10,906 - page.login - INFO - 已点击登录按钮
+2026-04-06 17:39:31,007 - page.login - WARNING - 未找到登录用户信息
+2026-04-06 17:39:31,007 - testcase.test_login - INFO - 空用户名登录失败，符合预期
+2026-04-06 17:39:33,278 - conftest - INFO - 浏览器已关闭
+2026-04-06 17:39:33,279 - WDM - INFO - ====== WebDriver manager ======
+2026-04-06 17:39:35,849 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:39:36,354 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:39:36,846 - WDM - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-06 17:39:37,527 - conftest - INFO - 浏览器启动成功
+2026-04-06 17:39:38,262 - page.login - INFO - 已打开页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:39:38,262 - conftest - INFO - 已打开登录页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:39:38,263 - testcase.test_login - INFO - 执行空密码登录测试
+2026-04-06 17:39:38,263 - page.login - INFO - 执行登录操作，用户名：admin
+2026-04-06 17:39:38,370 - page.login - INFO - 已输入用户名：admin
+2026-04-06 17:39:38,428 - page.login - INFO - 已输入密码
+2026-04-06 17:39:38,518 - page.login - INFO - 已点击登录按钮
+2026-04-06 17:39:58,598 - page.login - WARNING - 未找到登录用户信息
+2026-04-06 17:39:58,598 - testcase.test_login - INFO - 空密码登录失败，符合预期
+2026-04-06 17:40:00,881 - conftest - INFO - 浏览器已关闭
+2026-04-06 17:40:00,883 - WDM - INFO - ====== WebDriver manager ======
+2026-04-06 17:40:03,403 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:40:03,861 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:40:04,324 - WDM - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-06 17:40:05,053 - conftest - INFO - 浏览器启动成功
+2026-04-06 17:40:05,953 - page.login - INFO - 已打开页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:40:05,953 - conftest - INFO - 已打开登录页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:40:05,954 - testcase.test_login - INFO - 检查登录页面 URL
+2026-04-06 17:40:05,973 - testcase.test_login - INFO - 当前页面 URL: https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:40:08,249 - conftest - INFO - 浏览器已关闭
+2026-04-06 17:40:08,250 - WDM - INFO - ====== WebDriver manager ======
+2026-04-06 17:40:10,832 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:40:11,339 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:40:11,819 - WDM - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-06 17:40:12,558 - conftest - INFO - 浏览器启动成功
+2026-04-06 17:40:13,804 - page.login - INFO - 已打开页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:40:13,805 - conftest - INFO - 已打开登录页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:40:13,805 - testcase.test_login - INFO - 检查登录页面元素
+2026-04-06 17:40:13,859 - testcase.test_login - INFO - 所有登录元素都存在
+2026-04-06 17:40:16,098 - conftest - INFO - 浏览器已关闭
+2026-04-06 17:40:16,099 - WDM - INFO - ====== WebDriver manager ======
+2026-04-06 17:40:18,964 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:40:19,456 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:40:19,917 - WDM - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-06 17:40:20,574 - conftest - INFO - 浏览器启动成功
+2026-04-06 17:40:21,200 - page.login - INFO - 已打开页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:40:21,200 - conftest - INFO - 已打开登录页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:40:21,200 - testcase.test_login - INFO - 执行空字段登录测试
+2026-04-06 17:40:21,201 - page.login - INFO - 执行登录操作，用户名：
+2026-04-06 17:40:21,299 - page.login - INFO - 已输入用户名：
+2026-04-06 17:40:21,353 - page.login - INFO - 已输入密码
+2026-04-06 17:40:21,429 - page.login - INFO - 已点击登录按钮
+2026-04-06 17:40:41,489 - page.login - WARNING - 未找到登录用户信息
+2026-04-06 17:40:41,489 - testcase.test_login - INFO - 空字段登录失败，符合预期
+2026-04-06 17:40:43,755 - conftest - INFO - 浏览器已关闭
+2026-04-06 17:40:43,756 - WDM - INFO - ====== WebDriver manager ======
+2026-04-06 17:40:46,503 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:40:47,003 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:40:47,503 - WDM - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-06 17:40:48,190 - conftest - INFO - 浏览器启动成功
+2026-04-06 17:40:49,096 - page.login - INFO - 已打开页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:40:49,097 - conftest - INFO - 已打开登录页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:40:49,097 - testcase.test_login - INFO - 执行 Excel 数据登录测试：admin
+2026-04-06 17:40:49,097 - page.login - INFO - 执行登录操作，用户名：admin
+2026-04-06 17:40:49,202 - page.login - INFO - 已输入用户名：admin
+2026-04-06 17:40:49,289 - page.login - INFO - 已输入密码
+2026-04-06 17:40:49,384 - page.login - INFO - 已点击登录按钮
+2026-04-06 17:40:59,458 - page.login - INFO - 通过备用方式获取到登录用户：admin
+2026-04-06 17:40:59,458 - testcase.test_login - INFO - 登录成功，用户：admin
+2026-04-06 17:41:01,717 - conftest - INFO - 浏览器已关闭
+2026-04-06 17:41:01,718 - WDM - INFO - ====== WebDriver manager ======
+2026-04-06 17:41:04,322 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:41:04,799 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:41:05,327 - WDM - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-06 17:41:06,119 - conftest - INFO - 浏览器启动成功
+2026-04-06 17:41:06,807 - page.login - INFO - 已打开页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:41:06,807 - conftest - INFO - 已打开登录页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:41:06,807 - testcase.test_login - INFO - 执行 Excel 数据登录测试：test
+2026-04-06 17:41:06,807 - page.login - INFO - 执行登录操作，用户名：test
+2026-04-06 17:41:06,923 - page.login - INFO - 已输入用户名：test
+2026-04-06 17:41:06,996 - page.login - INFO - 已输入密码
+2026-04-06 17:41:07,072 - page.login - INFO - 已点击登录按钮
+2026-04-06 17:41:27,103 - page.login - WARNING - 未找到登录用户信息
+2026-04-06 17:41:29,382 - conftest - INFO - 浏览器已关闭
+2026-04-06 17:41:29,383 - WDM - INFO - ====== WebDriver manager ======
+2026-04-06 17:41:31,776 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:41:32,269 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-06 17:41:32,776 - WDM - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-06 17:41:33,466 - conftest - INFO - 浏览器启动成功
+2026-04-06 17:41:34,589 - page.login - INFO - 已打开页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:41:34,589 - conftest - INFO - 已打开登录页面：https://app-96v6jqe5u1hd.appmiaoda.com/login
+2026-04-06 17:41:34,590 - testcase.test_login - INFO - 执行 Excel 数据登录测试：admin
+2026-04-06 17:41:34,590 - page.login - INFO - 执行登录操作，用户名：admin
+2026-04-06 17:41:34,720 - page.login - INFO - 已输入用户名：admin
+2026-04-06 17:41:34,804 - page.login - INFO - 已输入密码
+2026-04-06 17:41:34,877 - page.login - INFO - 已点击登录按钮
+2026-04-06 17:41:54,931 - page.login - WARNING - 未找到登录用户信息
+2026-04-06 17:41:57,198 - conftest - INFO - 浏览器已关闭
